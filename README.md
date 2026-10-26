@@ -4,7 +4,7 @@
 ![License](https://img.shields.io/badge/License-MIT-brightgreen.svg)  
 
 ## **📌 Overview** 
-ZeroDay-SentinalAI is a framework powered by AI with the potential to revolutionize cybersecurity by addressing one of the most challenging aspects of threat detection—unknown vulnerabilities.
+ZeroDay-SentinalAI is a framework for addressing one of the most challenging aspects of threat detection—unknown vulnerabilities.
 
 ## Project Architecture
 The framework consists of six key components that work together to detect and mitigate zero-day attacks:
