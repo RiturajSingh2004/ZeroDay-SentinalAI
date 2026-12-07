@@ -7,6 +7,8 @@
 ZeroDay-SentinalAI is a framework for addressing one of the most challenging aspects of threat detection—unknown vulnerabilities.
 
 ## Project Architecture
+
+![System Architecture](system_architecture_diagram.png)
 The framework consists of six key components that work together to detect and mitigate zero-day attacks:
 
 - **Data Collection Module**: Gathers system metrics to establish behavioral baselines.
